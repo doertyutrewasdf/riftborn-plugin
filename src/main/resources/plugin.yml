@@ -1,0 +1,11 @@
+name: Riftborn
+version: 1.0.0
+main: me.riftborn.RiftbornPlugin
+api-version: '26.3'
+commands:
+  rift:
+    description: Riftborn commands
+    usage: "/rift help"
+permissions:
+  riftborn.admin:
+    default: op
